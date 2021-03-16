@@ -1,1 +1,2 @@
-1
+# How to set up a scoreboard
+
