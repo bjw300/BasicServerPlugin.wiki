@@ -9,6 +9,6 @@
 - "%onlineplayers%" : Shows the number of all online players connected to the server
 - "%maxplayers%" : Shows the maximum number of people set on the server
 ### this will be added soon
-- "%player%": 
-- "%playermoney%" : 
-- "%time%" : 
+- "%player%": The name of the player to which the tablist packet was sent.
+- "%playermoney%" : Player's money to which the tablist's packet was sent
+- "%time%" : Time in the region where the player's packet was sent from the tablist.
