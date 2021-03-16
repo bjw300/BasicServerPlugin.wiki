@@ -4,4 +4,4 @@
 
 ## sign
 - "default" : default server join message
-- "%player%" : name of the person who joined
+- "%player%" : the name of the player who joined
