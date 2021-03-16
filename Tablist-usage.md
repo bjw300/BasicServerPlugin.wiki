@@ -6,5 +6,9 @@
 - ! Line down with the \n symbol!
 
 ## sign
-- "default" : default server join message
-- "%player%" : name of the person who joined
+- "%onlineplayers%" : 
+- "%maxplayers%" : 
+### this will be added soon
+- "%player%": 
+- "%playermoney%" : 
+- "%time%" : 
