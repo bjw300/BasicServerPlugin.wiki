@@ -1,4 +1,4 @@
-# How to set up a join message
+# How to set up a join&quit message
 - Write the join message you want!
 - ! Please use '&' code for color
 
