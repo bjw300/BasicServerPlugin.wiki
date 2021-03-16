@@ -4,6 +4,7 @@
 - ! repeating-delays is tick
 - ! Please use '&' code for color
 - ! Line down with the \n symbol!
+
 ## sign
 - "default" : default server join message
 - "%player%" : name of the person who joined
