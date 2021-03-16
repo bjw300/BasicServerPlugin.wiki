@@ -6,8 +6,8 @@
 - ! Line down with the \n symbol!
 
 ## sign
-- "%onlineplayers%" : 
-- "%maxplayers%" : 
+- "%onlineplayers%" : Shows the number of all online players connected to the server
+- "%maxplayers%" : Shows the maximum number of people set on the server
 ### this will be added soon
 - "%player%": 
 - "%playermoney%" : 
