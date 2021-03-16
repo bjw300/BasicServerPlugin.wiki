@@ -1,5 +1,6 @@
 # How to set up a scoreboard
 - Enter the desired characters in "" in the order you want.
+- ! The lower the score, the lower the order!
 - ! The number of sequences is editable
 - ! repeating-delays is tick
 - ! Please use '&' code for color
